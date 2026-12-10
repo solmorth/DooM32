@@ -1,0 +1,48 @@
+DooM32: third-party material and trademarks
+===========================================
+
+RadioFoundry (https://github.com/RadioFoundry/RadioFoundry), MIT licence
+Copyright (c) 2026 The RadioFoundry Authors
+Used as a git submodule (boot ROM serial protocol, LCD driver, UART set-up). The FD6818 register tables in
+fd/sound.c and the hardware register values in fd/hw.c are taken from it.
+
+Doom
+Doom is a registered trademark of id Software LLC, a ZeniMax Media company. DooM32 is a non-commercial hobby
+project, not affiliated with or endorsed by id Software, ZeniMax or Baofeng. It contains no code, levels or
+assets from the original Doom: the engine and the level are its own.
+
+Freedoom (https://freedoom.github.io/), modified BSD licence
+Wall textures, sprites, digits, font and palette are taken from Freedoom 0.13.0. The WAD is not part of this
+repository (the build downloads it), but the built .bin contains those graphics, so this notice must go with any
+binary you pass on:
+
+﻿Copyright © 2001-2024
+Contributors to the Freedoom project.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+  * Neither the name of the Freedoom project nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS
+IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+For a list of contributors to the Freedoom project, see the file
+CREDITS.
